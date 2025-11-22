@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Full Stack Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Dark Mode Toggle -->
+    <div class="dark-toggle" onclick="toggleDarkMode()">🌙</div>
+
+    <!-- Navigation -->
+    <nav>
+      <div class="logo">MyPortfolio</div>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="hamburger" onclick="toggleMenu()">☰</div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero parallax fade-in">
+      <div class="hero-text slide-up">
+        <h1>
+          Hello, I'm Midhun Binoy;<span class="highlight">A Full Stack Developer</span>
+        </h1>
+        <p>I build beautiful, scalable, and efficient web applications.</p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn">View My Work</a>
+          <a href="resume.pdf" class="btn resume-btn" download>
+            Download Resume 📄
+          </a>
+        </div>
+      </div>
+
+      <img src="assets/profile.jpeg" class="hero-img" alt="Profile" />
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about fade-in">
+      <h2>About Me</h2>
+      <p>
+        I am a passionate Full Stack Developer with strong fundamentals in web
+        technologies. I love building interactive UI, solving complex problems,
+        and creating scalable backend systems.
+      </p>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="skills fade-in">
+      <h2>My Skills</h2>
+
+      <div class="skills-container">
+        <div class="skill-card slide-up">
+          <h3>Frontend</h3>
+          <ul>
+            <li>HTML / CSS</li>
+            <li>JavaScript</li>
+            <li>React.js</li>
+            <li>Responsive Design</li>
+          </ul>
+        </div>
+
+        <div class="skill-card slide-up">
+          <h3>Backend</h3>
+          <ul>
+            <li>Node.js</li>
+            <li>Express.js</li>
+            <li>MongoDB</li>
+            <li>REST APIs</li>
+          </ul>
+        </div>
+
+        <div class="skill-card slide-up">
+          <h3>Tools & Others</h3>
+          <ul>
+            <li>Git & GitHub</li>
+            <li>VS Code</li>
+            <li>Postman</li>
+            <li>SQL Basics</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="projects fade-in">
+      <h2>Projects</h2>
+
+      <div class="project-grid">
+        <div class="project-card slide-up">
+          <img src="assets/project1.webp" alt="" />
+          <h3>Expense Tracker</h3>
+          <p>
+            A full-featured expense tracker with dark mode, animations, and
+            editing tools.
+          </p>
+          <a
+            href="https://github.com/YOUR_GITHUB_USERNAME/todo-app"
+            target="_blank"
+            class="github-btn">
+            🧑‍💻 View on GitHub
+          </a>
+        </div>
+
+        <div class="project-card slide-up">
+          <img src="assets/project2.jpg" alt="" />
+          <h3>Portfolio Website</h3>
+          <p>
+            A beautifully designed personal portfolio website showcasing skills
+            and projects.
+          </p>
+          <a
+            href="https://github.com/YOUR_GITHUB_USERNAME/todo-app"
+            target="_blank"
+            class="github-btn">
+            🧑‍💻 View on GitHub
+          </a>
+        </div>
+
+        <div class="project-card slide-up">
+          <img src="assets/project3.png" alt="" />
+          <h3>To-Do App</h3>
+          <p>A modern to-do management tool with local storage support.</p>
+          <a
+            href="https://github.com/YOUR_GITHUB_USERNAME/todo-app"
+            target="_blank"
+            class="github-btn">
+            🧑‍💻 View on GitHub
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="blog fade-in">
+      <h2>Blog</h2>
+
+      <div class="blog-container">
+        <div class="blog-card slide-up">
+          <img src="assets/blog1.jpeg" alt="" />
+          <h3>Why Every Dev Should Learn JavaScript</h3>
+          <p>
+            JavaScript is the backbone of the web — here’s why it’s essential
+            for modern devs.
+          </p>
+        </div>
+
+        <div class="blog-card slide-up">
+          <img src="assets/blog2.jpg" alt="" />
+          <h3>How I Built My First Full Stack Project</h3>
+          <p>A beginner-friendly breakdown of my development workflow.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact fade-in">
+      <h2>Contact Me</h2>
+
+      <form id="contact-form">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Email Address" required />
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+        <p id="form-status" class="text-muted" style="margin-top: 10px"></p>
+      </form>
+    </section>
+
+    <footer>© 2025 Full Stack Developer | All Rights Reserved.</footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
